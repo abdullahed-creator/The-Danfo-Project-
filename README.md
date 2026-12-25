@@ -1,1 +1,28 @@
-The Danfo Project is a comprehensive platform meticulously crafted to enhance the efficiency and convenience of transportation systems. This platform seamlessly integrates cutting-edge technologies, real-time data analytics, and collaborative platforms to provide a centralized solution for optimizing the entire transportation experience. With a user-friendly interface, it simplifies route planning, offers instant updates on traffic conditions, and facilitates seamless communication among stakeholders. The platform is not only a storage space for files and data but a dynamic ecosystem fostering innovation and continuous improvement in the realm of transportation, ultimately making journeys more streamlined, accessible, and user-centric
+# The Danfo Project
+
+A website for a transport platform serving passengers, drivers, route agents and marketers.
+
+## Pages
+
+| File | What it is |
+| --- | --- |
+| `index.html` | Home page |
+| `Log-in.html` | Log in |
+| `sign-up.html` | Choose an account type |
+| `passenger.html`, `driver.html`, `Route-Agent.html`, `marketer.html` | Sign-up forms |
+
+Built with HTML and CSS, plus a little JavaScript (`demo.js`) for the forms.
+
+## Status
+
+This is a front-end demo. There is no server or database yet, so nothing typed into the forms is sent or saved.
+
+## Run it
+
+Open `index.html` in a browser.
+
+## Next steps
+
+- Add a backend for accounts and log in
+- Route planning
+- Traffic updates
