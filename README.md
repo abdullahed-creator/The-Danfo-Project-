@@ -1,4 +1,8 @@
-# The Danfo Project
+# The Danfo Project 🚌
+
+**[Visit the live site](https://abdullahed-creator.github.io/The-Danfo-Project-/)**
+
+![Home page preview](preview.png)
 
 A website for a transport platform serving passengers, drivers, route agents and marketers.
 
